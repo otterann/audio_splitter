@@ -1,0 +1,15 @@
+FFmpeg Binary Distribution Notice
+=================================
+
+The bundled binaries `ffmpeg.exe` and `ffprobe.exe` originate from the
+64-bit static Windows `full_build` distribution provided by gyan.dev:
+
+- Upstream project: FFmpeg (https://ffmpeg.org/)
+- Build provider: https://www.gyan.dev/ffmpeg/builds/
+- Build version: 2025-01-22-git-e20ee9f9ae-full_build-www.gyan.dev
+- Source commit: https://github.com/FFmpeg/FFmpeg/commit/e20ee9f9ae
+- License: GNU General Public License version 3 (GPLv3)
+
+FFmpeg is free software licensed under the GNU General Public License
+version 3. See the `LICENSE` file in the root directory of this distribution
+for the complete text of the GNU General Public License v3.0.

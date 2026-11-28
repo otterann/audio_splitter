@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=75.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "audio-splitter"
+version = "0.1.0"
+description = "Przenośna aplikacja desktopowa do bezstratnego dzielenia długich nagrań audio MP3 i M4A."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "GPL-3.0-only"
+authors = [
+    { name = "Audio Splitter Contributors" }
+]
+dependencies = [
+    "PySide6>=6.12.0; python_version >= '3.15'",
+    "PySide6>=6.8.0; python_version < '3.15'",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-qt>=4.4",
+    "ruff>=0.8",
+    "pyinstaller>=6.11",
+    "pyinstaller-hooks-contrib>=2024.10",
+]
+
+[project.gui-scripts]
+audio-splitter = "audio_splitter.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+audio_splitter = [
+    "resources/*.qss",
+    "resources/icons/*",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+qt_api = "pyside6"
+
+[tool.ruff]
+target-version = "py313"
+line-length = 100
+src = ["src", "tests", "packaging"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

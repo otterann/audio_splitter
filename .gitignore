@@ -1,0 +1,18 @@
+# Środowisko i cache Pythona
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Artefakty budowania PyInstaller i paczka dystrybucyjna ZIP
+/build/
+/dist/
+
+# Lokalne binaria FFmpeg (>100 MB; build_portable.py kopiuje je z C:\ffmpeg\bin)
+tools/ffmpeg/windows-x64/*.exe
+
+# Dokument roboczy specyfikacji
+/SPECYFIKACJA.md
